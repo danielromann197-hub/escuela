@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Inscripción | NextGen Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-mesh"></div>
+
+    <header class="glass header-compact">
+        <nav class="container nav-wrapper">
+            <div class="logo">
+                <a href="index.html" class="logo-text">NextGen<span>Academy</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="metodologia.html">Metodología</a></li>
+                <li><a href="mentores.html">Mentores</a></li>
+                <li><a href="registro.html" class="btn-primary">Inscríbete</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" style="padding-top: 150px; padding-bottom: 100px;">
+        <div class="contact-wrapper glass reveal" style="max-width: 800px; margin: 0 auto; display: block; padding: 60px;">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <span class="badge">Admisiones Abiertas</span>
+                <h1>Únete a la <span>Próxima Generación</span></h1>
+                <p>Completa tus datos y un mentor se pondrá en contacto contigo para tu entrevista de admisión.</p>
+            </div>
+            
+            <form class="contact-form">
+                <div class="form-group">
+                    <label style="display: block; margin-bottom: 10px; font-weight: 600; color: var(--secondary);">Nombre Completo</label>
+                    <input type="text" placeholder="Ej. Juan Pérez" required style="width: 100%;">
+                </div>
+                <div class="form-group" style="margin-top: 20px;">
+                    <label style="display: block; margin-bottom: 10px; font-weight: 600; color: var(--secondary);">Correo Electrónico</label>
+                    <input type="email" placeholder="tu@email.com" required style="width: 100%;">
+                </div>
+                <div class="form-group" style="margin-top: 20px;">
+                    <label style="display: block; margin-bottom: 10px; font-weight: 600; color: var(--secondary);">Número Telefónico / WhatsApp</label>
+                    <input type="tel" placeholder="+52 000 000 0000" required style="width: 100%;">
+                </div>
+                
+                <div style="margin-top: 40px;">
+                    <button type="submit" class="btn-main" style="width: 100%; justify-content: center; font-size: 1.1rem; padding: 20px;">
+                        Enviar Solicitud de Registro <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                <p style="text-align: center; font-size: 0.8rem; color: var(--text-muted); margin-top: 20px;">
+                    Al registrarte, aceptas nuestros términos de servicio y política de privacidad.
+                </p>
+            </form>
+        </div>
+    </main>
+
+    <footer class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="logo-text">NextGen<span>Academy</span></span>
+                <p>Educación disruptiva para mentes digitales.</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NextGen Academy. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
